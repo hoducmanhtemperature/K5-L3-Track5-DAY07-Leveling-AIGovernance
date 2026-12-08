@@ -1,5 +1,5 @@
 nguon,quyet_dinh,can_cu,loc_bo,ghi_chu
-S1A_APP,…,…,,
-S1B_APP,…,…,,
-S2_MOI_GIOI,…,…,,
-S3_DOI_TAC,…,…,,
+S1A_APP,LOAI,"Điều khoản tuyển dụng 2023–2024 chỉ ghi chung cải thiện dịch vụ, không có đồng ý riêng cho mục đích huấn luyện AI theo Luật 91/2025 Điều 9.",,Không sử dụng cho huấn luyện; giữ lưu trữ theo mục đích tuyển dụng ban đầu.
+S1B_APP,DUNG_CO_DIEU_KIEN,"Có ô đồng ý riêng không bật sẵn cho mục đích huấn luyện mô hình theo Luật 91/2025 Điều 9, nhưng phải loại bỏ hồ sơ ứng viên đã phản đối.",phan_doi_huan_luyen=co,"Bắt buộc lọc phan_doi_huan_luyen=co theo NĐ 356/2025 Điều 5 và kiểm định thiên lệch nhãn."
+S2_MOI_GIOI,LOAI,"Hồ sơ mua từ công ty môi giới (120 triệu đồng) vi phạm điều cấm mua bán DLCN (Luật 91/2025 Điều 7 khoản 6), không có bằng chứng đồng ý và nhãn do bên ngoài tự gán.",,Báo Pháp chế rà soát hợp đồng mua dữ liệu và thực hiện xóa toàn bộ tập S2_MOI_GIOI.
+S3_DOI_TAC,LOAI,"Hồ sơ chuyển giao theo hợp đồng sáp nhập 2023 chỉ phục vụ vận hành đội xe cũ, không có cơ sở pháp lý để huấn luyện tuyển dụng và nhãn khác tiêu chí CaseCo.",,Không đưa vào tập huấn luyện DriverFast.
